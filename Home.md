@@ -6,7 +6,7 @@ The focus of this project is to digitalize parts of the admission process of the
 
 Semester project at the University of Applied Sciences Northwestern Switzerland (FHNW)
 
-Lecturers: Prof. Dr. Andreas Martin, Dr. Emanuele Laurenzi, Charuta Pande, Maja Spahic
+Lecturers: Prof. Dr. Andreas Martin, Dr. Emanuele Laurenzi, Maja Spahic, Charuta Pande
 
 Coach: Maja Spahic
 
