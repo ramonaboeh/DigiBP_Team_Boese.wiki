@@ -6,7 +6,7 @@ Semester project at the University of Applied Sciences North-Western Switzerland
 
 Lecturers: Prof. Dr. Andreas Martin, Dr. Emanuele Laurenzi, Charuta Pande, Maja Spahic
 
-Coach: Charuta Pande
+Coach: Maja Spahic
 
 Authors: David Mäder, Patrick Consonni, Ramona Boeh, Zoe Mitter 
 Date: 03.05.2022
