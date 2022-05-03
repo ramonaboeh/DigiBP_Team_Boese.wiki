@@ -1,6 +1,6 @@
 Welcome to the DigiBP_Team_Boese wiki!
 
-
+The main focus of this project is to digitalize parts of the admission process of the Kalaidos FH, the business logic either from the Law School or Business School. 
 
 Semester project at the University of Applied Sciences North-Western Switzerland (FHNW)
 
