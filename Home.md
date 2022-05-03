@@ -1,4 +1,4 @@
-## Welcome to the DigiBP_Team_Boese wiki!
+Welcome to the DigiBP_Team_Boese wiki!
 
 The focus of this project is to digitalize parts of the admission process of the Kalaidos FH, the business logic either from the Law School or Business School. 
 
