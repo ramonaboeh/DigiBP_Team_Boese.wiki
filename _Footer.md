@@ -1,0 +1,1 @@
+FHNW | David Mäder, Patrick Consonni, Ramona Boeh, Zoe Mitter
