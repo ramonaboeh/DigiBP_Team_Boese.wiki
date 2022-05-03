@@ -8,5 +8,6 @@ Lecturers: Prof. Dr. Andreas Martin, Dr. Emanuele Laurenzi, Charuta Pande, Maja 
 
 Coach: Maja Spahic
 
-Authors: David Mäder, Patrick Consonni, Ramona Boeh, Zoe Mitter 
+Authors: David Mäder, Patrick Consonni, Ramona Boeh, Zoe Mitter
+
 Date: 03.05.2022
